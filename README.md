@@ -1,9 +1,23 @@
-# store-managment
+# Store Management — donation & expense tracker
 
-## Available Scripts
+A single-tenant donation/expense tracker with real-time sync. (The later, full version is [foundation](https://github.com/sadekur/foundation).)
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- Firebase Auth login
+- Projects with income/expense transactions
+- Yearly summary screen
+- Live sync indicator (Firestore)
 
-### `npm run build`
+## Tech stack
+
+React (Create React App), Tailwind CSS, Firebase Auth + Firestore
+
+Live demo: https://store-managment-ten.vercel.app
+
+## Getting started
+
+```bash
+npm install
+npm start   # http://localhost:3000
+```
